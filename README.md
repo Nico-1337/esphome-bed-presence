@@ -89,4 +89,4 @@ There is also an [AGENTS.md](AGENTS.md) for AI coding assistants working on it.
 
 ## License
 
-MIT. Made by Nicolas Holder. More projects on [nholder.fr](https://nholder.fr/en/).
+MIT. Made by Nicolas Holder. [Project page](https://nholder.fr/en/projects/lit.html), and more projects on [nholder.fr](https://nholder.fr/en/).

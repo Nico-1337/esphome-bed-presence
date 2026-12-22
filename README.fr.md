@@ -96,4 +96,4 @@ Un [AGENTS.md](AGENTS.md) donne les consignes aux assistants de code IA.
 
 ## Licence
 
-MIT. Fait par Nicolas Holder. D'autres projets sur [nholder.fr](https://nholder.fr).
+MIT. Fait par Nicolas Holder. [La fiche du projet](https://nholder.fr/projets/lit.html), et mes autres projets sur [nholder.fr](https://nholder.fr).
